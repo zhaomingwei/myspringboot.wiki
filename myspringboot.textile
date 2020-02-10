@@ -1,0 +1,1 @@
+根据table配置文件自动创建mapper
